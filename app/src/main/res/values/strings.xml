@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SRGO</string>
+    <string name="app_subtitle">Smart Restaurant Ordering &amp; Management</string>
+    <string name="tab_sign_in">Sign In</string>
+    <string name="tab_register">Register</string>
+    <string name="label_restaurant_name">रेस्टोरेंट का नाम</string>
+    <string name="hint_restaurant_name">जैसे: Sumitfood</string>
+    <string name="label_mobile_number">मोबाइल नंबर</string>
+    <string name="label_password">पासवर्ड</string>
+    <string name="action_create_account">Create Account</string>
+    <string name="action_logout">लॉग आउट करें</string>
+    <string name="subscription_title">सब्सक्रिप्शन प्लान चुनें</string>
+    <string name="subscription_plan_settings_btn">Plan &amp; Account सेट करें</string>
+    <string name="subscription_confirm_btn">पेमेंट कन्फ़र्म करें और ऐप अनलॉक करें</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_qr_upi">QR &amp; UPI</string>
+    <string name="nav_payments">Payments</string>
+    <string name="nav_location">Location</string>
+    <string name="action_customer_view">Customer View</string>
+    <string name="action_owner_view">Owner View</string>
+    <string name="customer_select_menu">मेन्यू चुनें</string>
+    <string name="customer_your_order">आपका ऑर्डर</string>
+    <string name="customer_order_more">और ऑर्डर करें</string>
+    <string name="upi_not_found">कोई UPI ऐप नहीं मिला — कृपया सीधे UPI ID पर भुगतान करके UTR नंबर डालें।</string>
+</resources>

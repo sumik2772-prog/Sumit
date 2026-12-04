@@ -1,0 +1,6 @@
+{
+  "name": "SRGO",
+  "description": "Smart restaurant table QR ordering, live kitchen orders, menu, and UPI payment management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
